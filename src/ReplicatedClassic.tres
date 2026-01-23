@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=57 format=3 uid="uid://br6qt8lkipa6y"]
+[gd_resource type="Theme" format=3 uid="uid://br6qt8lkipa6y"]
 
 [ext_resource type="StyleBox" uid="uid://dxgdphl2fer2d" path="res://UI/ReplicatedClassicTheme/ButtonDisabled.tres" id="1_am3it"]
 [ext_resource type="StyleBox" uid="uid://bimpyjnc5kssd" path="res://UI/ReplicatedClassicTheme/ButtonPress.tres" id="2_1038m"]
