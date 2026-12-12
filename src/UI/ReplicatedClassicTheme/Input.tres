@@ -1,4 +1,4 @@
-[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://cxou4cmso1a0n"]
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://cxou4cmso1a0n"]
 
 [ext_resource type="Texture2D" uid="uid://7w722hx8sdq" path="res://UI/ReplicatedClassicTheme/input_type.png" id="1_a83mc"]
 
